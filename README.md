@@ -1,4 +1,4 @@
-# Infraknit-Asset-Management-V1-SNMP-Flow
+
 # InfraKnit SNMP Architecture & Flow
 
 Complete reference for how InfraKnit discovers, registers, and polls SNMP devices.
